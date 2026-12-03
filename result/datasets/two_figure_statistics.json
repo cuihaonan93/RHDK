@@ -1,0 +1,118 @@
+{
+  "input_files": {
+    "Train": "train.csv",
+    "Validation": "val.csv",
+    "Test": "test.csv",
+    "Generalization (0104)": "processed_0104.csv"
+  },
+  "scaler": "scaler_0101_train.json",
+  "scale": "inverse-standardized recorded scale; no numerical unit conversion",
+  "units": {
+    "RotorSpeed": "rpm",
+    "GeneratorSpeed": "rpm",
+    "GeneratorTorque": "kN·m",
+    "PitchAngle": "°",
+    "WindSpeed": "m/s"
+  },
+  "unit_basis": "User-approved inferred engineering units; not manufacturer-certified. Torque is 2 * grConverterTorque.",
+  "time_dependence": "one-second observations, not independent replicates",
+  "histogram": "25 common bins, within-group bin fractions",
+  "variables": {
+    "WindSpeed": {
+      "groups": {
+        "Train": {
+          "n": 60479,
+          "counts": [
+            61,
+            327,
+            1206,
+            2866,
+            5866,
+            8599,
+            8993,
+            7028,
+            4099,
+            2632,
+            1711,
+            1553,
+            1612,
+            2108,
+            1994,
+            1894,
+            2144,
+            1666,
+            1379,
+            1135,
+            958,
+            462,
+            156,
+            18,
+            12
+          ],
+          "mean": 10.882668014996941,
+          "std_population": 2.5532397925996904
+        },
+        "Generalization (0104)": {
+          "n": 86400,
+          "counts": [
+            0,
+            0,
+            0,
+            3,
+            54,
+            190,
+            741,
+            1898,
+            3847,
+            6322,
+            7343,
+            8354,
+            8380,
+            8163,
+            7723,
+            7387,
+            6950,
+            6552,
+            5274,
+            3827,
+            2154,
+            944,
+            266,
+            28,
+            0
+          ],
+          "mean": 13.462062674409724,
+          "std_population": 1.8728435798230143
+        }
+      },
+      "bin_edges": [
+        6.070854,
+        6.60281744,
+        7.134780879999999,
+        7.666744319999999,
+        8.19870776,
+        8.7306712,
+        9.26263464,
+        9.79459808,
+        10.326561519999998,
+        10.85852496,
+        11.390488399999999,
+        11.922451839999999,
+        12.45441528,
+        12.98637872,
+        13.51834216,
+        14.050305599999998,
+        14.58226904,
+        15.114232479999998,
+        15.64619592,
+        16.17815936,
+        16.7101228,
+        17.24208624,
+        17.774049679999997,
+        18.30601312,
+        18.837976559999998,
+        19.36994
+      ]
+    }
+  }
+}

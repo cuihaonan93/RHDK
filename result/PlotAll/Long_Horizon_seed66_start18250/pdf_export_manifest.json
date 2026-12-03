@@ -1,0 +1,39 @@
+{
+  "seed": 66,
+  "start": 18250,
+  "horizon": 50000,
+  "windows": [
+    {
+      "tag": "A",
+      "first": 24406,
+      "stop": 24456
+    },
+    {
+      "tag": "B",
+      "first": 39080,
+      "stop": 39130
+    }
+  ],
+  "sources": {
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\datasets\\scaler_0101_train.json": "558cfb6a4e7c09d4aec82dd2c5b140df02444a57aca7c14a372c9db08b16a12f",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Generalization_Test\\seed_66\\metrics\\evaluation_protocol.json": "71390c4d4a1137349b2e43e190630639b2de11b58142b924b9b19dfdd48acb7e",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_18250_horizon_50000.csv": "76441a6ca33745465f8351740be5584462074c55b90cca035c073dde99d8da4c",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\datasets\\processed_0104.csv": "5bc0f6776b845289cf242bf5a39c16157ebfb792e38c628d45ba73e8004b2ffe",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Generalization_Test\\seed_66\\metrics\\metrics_by_start.csv": "ae07ba030c51ef8cf4fc257f26bec7845ec4ad30205ef7a6bd8213133afb23f1"
+  },
+  "figures": [
+    {
+      "file": "long_horizon_seed66_overview_insets.pdf",
+      "sha256": "019b70b0f6c42e0d1324cb19944f4f3c63e8d42c000f0aca3d1bab57da60cce7"
+    },
+    {
+      "file": "long_horizon_seed66_overview_insets.svg",
+      "sha256": "4dec3ea987376ed06add5c508f3264171998eb127db69f341363894c2504d0b6"
+    }
+  ],
+  "source_code": "52ebf0933fd6e33e9d83fb4e2a272051d7724110c828cb2880d59d61892c0600",
+  "no_reinitialization": true,
+  "seed_averaging": false,
+  "smoothing": false,
+  "export": "Original plotted curves and text; no raster embedding or data changes"
+}

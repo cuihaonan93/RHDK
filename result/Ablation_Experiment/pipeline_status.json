@@ -1,0 +1,25 @@
+{
+  "status": "completed",
+  "stage": "ablation",
+  "plots": [
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\ablation_trajectory_100steps.png",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\ablation_error_100steps.png",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\ablation_method_grid_100steps_start_2652.png",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\ablation_method_grid_100steps_start_6480.png",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\ablation_method_grid_100steps_start_10308.png",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\ablation_trajectory_500steps.png",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\ablation_error_500steps.png",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\ablation_method_grid_500steps_start_2572.png",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\ablation_method_grid_500steps_start_6280.png",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\ablation_method_grid_500steps_start_9988.png",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\ablation_trajectory_1000steps.png",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\ablation_error_1000steps.png",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\ablation_method_grid_1000steps_start_2472.png",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\ablation_method_grid_1000steps_start_6030.png",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\ablation_method_grid_1000steps_start_9588.png",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\ablation_rmse_bar.png",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\ablation_relative_performance.png",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\ablation_radar.png",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\code\\..\\result\\Ablation_Experiment\\plots\\figure_manifest.json"
+  ]
+}

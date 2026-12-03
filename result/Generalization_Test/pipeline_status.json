@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "stage": "generalization",
+  "runs": [
+    {
+      "seed": 66,
+      "metric_rows": 60,
+      "checkpoint_sha256": "95db2900dab8cc021563d216e88dbae337b9f11e00be4c1667ea6961cc31f554"
+    },
+    {
+      "seed": 67,
+      "metric_rows": 60,
+      "checkpoint_sha256": "2a489de1537db1ca3dc760bc2dca2a379c9e9c406697d6f6e11555fdaf59f640"
+    },
+    {
+      "seed": 68,
+      "metric_rows": 60,
+      "checkpoint_sha256": "b8cc763102a8083ca5031e5598f00fbe2ea4f123a68ebfb6cae2d5882ff83dcd"
+    }
+  ],
+  "elapsed_seconds": 287.07120839999993,
+  "plots": [
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_trajectory_100steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_error_100steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_trajectory_500steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_error_500steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_trajectory_1000steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_error_1000steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_trajectory_10000steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_error_10000steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_trajectory_50000steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_error_50000steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_horizon_summary.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\distribution_shift_diagnostic.png"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+ "version": 1,
+ "scripts": {
+  "plot_dataset_distributions.py": {
+   "entry": "main",
+   "cost": "medium",
+   "notes": "",
+   "stems": [
+    "four_state_boxplots",
+    "train_vs_0104_wind_speed"
+   ]
+  },
+  "plot_main_results.py": {
+   "entry": "run",
+   "cost": "medium",
+   "notes": "",
+   "stems": [
+    "main_trajectory_grid_100_500_1000steps"
+   ]
+  },
+  "plot_main_overview.py": {
+   "entry": "main",
+   "cost": "medium",
+   "notes": "",
+   "stems": [
+    "main_trajectory_grid_100_500_1000steps@plot_main_overview"
+   ],
+   "stem_aliases": {
+    "main_trajectory_grid_100_500_1000steps": "main_trajectory_grid_100_500_1000steps@plot_main_overview"
+   }
+  }
+ }
+}

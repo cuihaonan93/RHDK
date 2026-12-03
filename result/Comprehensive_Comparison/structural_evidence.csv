@@ -1,0 +1,6 @@
+method,label,parameters,input_history_steps,history_state_values,latent_dimension,recurrence_state_dim,explicit_AB,recurrence,analysis_boundary,A_spectral_radius_mean,A_spectral_radius_max,cross_date_0104_evaluated,stochastic_repetitions
+rolling_hankel,Rolling Hankel,81028,100,400,64.0,400,True,history shift + nonlinear re-encoding,Latent A/B only; A spectrum is not the closed rolling-map spectrum,0.14422822919096223,0.1692389152623707,True,3
+linear_dmdc,Affine DMDc,32,1,4,4.0,4,True,affine state recursion,A is the actual homogeneous state-update matrix; forced boundedness also depends on inputs,0.9939344041310513,0.9939344041310513,False,1
+edmdc,Quadratic EDMDc,252,1,4,14.0,14,True,fixed quadratic lift once; affine latent recursion,"Explicit dictionary and latent A/B; spectrum describes this latent recurrence, not global physical fidelity",0.9944091972731636,0.9944091972731635,False,1
+deep_koopman,Deep Koopman,30340,1,4,64.0,64,True,learned state lift once; latent recursion,A/B are explicit; learned decoder limits physical interpretation of latent modes,0.8884399730955495,0.8925954231013615,False,3
+neural_narx,Controlled MLP,68868,1,4,,4,False,nonlinear state recursion,No fixed A/B; local Jacobians can be computed but no single global linear spectrum,,,False,3

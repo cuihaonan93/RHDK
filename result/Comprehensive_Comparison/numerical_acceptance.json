@@ -1,0 +1,17 @@
+{
+  "status": "numerical_acceptance_passed",
+  "compared_methods": 5,
+  "trajectory_sources": 135,
+  "raw_metric_rows": 540,
+  "long_window_diagnostic_rows": 180,
+  "protected_historical_files": 574,
+  "png_count": 3,
+  "png_dpi": 500,
+  "independent_score_recomputation": "passed",
+  "metrics_recomputed_from_trajectories": ["RMSE", "R2"],
+  "truth_time_alignment": "frozen test slices checked",
+  "checkpoint_loading": "weights_only=True; strict=True; all weights finite",
+  "overall_score": "not computed; no radar-area ranking",
+  "visual_acceptance": "not completed: screenshot compositor UnknownVizError and SCREENSHOT_GPU_COOLDOWN",
+  "skill_repair": "blocked: installer rejects local paths; original full repository clone timed out; no successful reinstall"
+}

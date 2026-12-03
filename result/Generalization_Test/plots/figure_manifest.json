@@ -1,0 +1,563 @@
+{
+  "plot_source_sha256": "efd7b6778bd634cfb71ea3da49812df481c230c854700475781e04abcc645565",
+  "plot_style_sha256": "840c471b54b1bd353141f63173deb3a2d47e1f391f5b7afe2d19383def4545b4",
+  "figures": [
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\plots\\generalization_trajectory_100steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\plots\\generalization_error_100steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\plots\\generalization_trajectory_500steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\plots\\generalization_error_500steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\plots\\generalization_trajectory_1000steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\plots\\generalization_error_1000steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\plots\\generalization_trajectory_10000steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\plots\\generalization_error_10000steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\plots\\generalization_trajectory_50000steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\plots\\generalization_error_50000steps.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\plots\\generalization_horizon_summary.png",
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\plots\\distribution_shift_diagnostic.png"
+  ],
+  "figure_count": 12,
+  "format": "PNG only",
+  "dpi": 500,
+  "protocol": "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\protocol\\generalization_protocol.json",
+  "protocol_sha256": "e0048fc16dd314fe725b25fa956e22bf8467341d34176ee0133fb71726c0758f",
+  "sources": {
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\protocol\\generalization_protocol.json": {
+      "sha256": "e0048fc16dd314fe725b25fa956e22bf8467341d34176ee0133fb71726c0758f",
+      "bytes": 2756
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\datasets\\train.csv": {
+      "sha256": "d771318cf5f986ec7ddf0815b22deefd05124bf8eea6730015576ecef971a905",
+      "bytes": 9557362
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\datasets\\processed_0104.csv": {
+      "sha256": "5bc0f6776b845289cf242bf5a39c16157ebfb792e38c628d45ba73e8004b2ffe",
+      "bytes": 13339222
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\datasets\\scaler_0101_train.json": {
+      "sha256": "558cfb6a4e7c09d4aec82dd2c5b140df02444a57aca7c14a372c9db08b16a12f",
+      "bytes": 873
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_17340_horizon_100.csv": {
+      "sha256": "b4cba31c558ab4bb05ff96367c50a374db1a46753e376a0a15d0540750cf6dc0",
+      "bytes": 25424
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_17340_horizon_100.csv": {
+      "sha256": "7a7abc815cd971066f251e0cea58d619d973d7053ab08c9eca60f5364c0e7d8f",
+      "bytes": 25448
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_17340_horizon_100.csv": {
+      "sha256": "b007c458e733a4c805259360cfa8b91a9a36575bbb1c4abb145d270b3f2c59b5",
+      "bytes": 25420
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_43200_horizon_100.csv": {
+      "sha256": "b8678fa2cf282d05d9143ae3e83047c96b0d1cecffec79466b4fe5ffed93aa65",
+      "bytes": 25257
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_43200_horizon_100.csv": {
+      "sha256": "3e4a20eb593bf2fe66d2ba45fff97a708ae3b252f1e92bec63eab010b783698e",
+      "bytes": 25278
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_43200_horizon_100.csv": {
+      "sha256": "ff5f18892d187b1cbee63a9f37f90b615be40768b15df03034e82a54b9893795",
+      "bytes": 25292
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_69059_horizon_100.csv": {
+      "sha256": "626a11b3e7442cf3213553328550b0b33a7cb502326723e7477e6902ac5f3535",
+      "bytes": 25240
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_69059_horizon_100.csv": {
+      "sha256": "d63138b0cc231e968c1249b61ac471d3ea033c888d3455d15b86792437b693f2",
+      "bytes": 25274
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_69059_horizon_100.csv": {
+      "sha256": "a6a7f7f76125b0ef5ac44b1b04e99578454d7a947759632491c6d3133caf66c3",
+      "bytes": 25270
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_17260_horizon_500.csv": {
+      "sha256": "407a79c20e84bd6f8acbf7573fe8d63f5cf1c40e1dd094cc78bd68bc5d320aa1",
+      "bytes": 125774
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_17260_horizon_500.csv": {
+      "sha256": "e53c09a93207802b72dc7a36f691a2c73d7aadb78be8c36e1b594994ac496e4b",
+      "bytes": 125871
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_17260_horizon_500.csv": {
+      "sha256": "86a9e0097dbe8970c0b44000e2aac68011ca546bd008c6b532f5414fc1e41fee",
+      "bytes": 125931
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_43000_horizon_500.csv": {
+      "sha256": "254a25f71153c02723c26a5e78d00ee3a1dbd36cd03725ab5412b2a8b514a80f",
+      "bytes": 125610
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_43000_horizon_500.csv": {
+      "sha256": "f4706e6d7a2a21525e0aad2d32f7ed37cbb06fe1d6e17f762108f77b7a5da64c",
+      "bytes": 125683
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_43000_horizon_500.csv": {
+      "sha256": "a456fd167eafc49541b5a8525f76feba1d743104dc36d7b9be1dd4e71a36b036",
+      "bytes": 125757
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_68739_horizon_500.csv": {
+      "sha256": "98c9ef112005340a17b075c463253b52e2cda6f3c186cdd90380657572b8de7e",
+      "bytes": 125319
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_68739_horizon_500.csv": {
+      "sha256": "090b289d48d852a928d76d380f34269dd1909c8ecbd0ad5421c85e1509ab3412",
+      "bytes": 125354
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_68739_horizon_500.csv": {
+      "sha256": "66ed5ae287db51a9f34989775bf68941a626edf91fc3e736ad42538c4ff07f4b",
+      "bytes": 125413
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_17160_horizon_1000.csv": {
+      "sha256": "1546451deebe6fffdf0083a52ea7666d6ad2be622a6008d196b6752b88731a28",
+      "bytes": 250098
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_17160_horizon_1000.csv": {
+      "sha256": "d12409f9e561f22988213c9646c115f42edc9c1e9ddc1442c696f1ac69b17777",
+      "bytes": 250158
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_17160_horizon_1000.csv": {
+      "sha256": "99e6f14dad2b4f989453ff2aca631c97cc2a396e3ded27db6f69f36a2815193b",
+      "bytes": 250311
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_42750_horizon_1000.csv": {
+      "sha256": "fcce0a93bc727eb847a5b8175eba6492d9f57237f50104d65c15e30f1c47bef3",
+      "bytes": 250468
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_42750_horizon_1000.csv": {
+      "sha256": "4690703f8c476a7477f62a2cbdb8eb085a677d236e85d69c91831b20f8230283",
+      "bytes": 250636
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_42750_horizon_1000.csv": {
+      "sha256": "3b1729d48e93b81cae680c3c3eb26bdc693b746a6565172ccf6c88d473258243",
+      "bytes": 250754
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_68339_horizon_1000.csv": {
+      "sha256": "e021556f0369789d480b9cdda075a533667d3eb969a5daf38ec4a1f139c88f32",
+      "bytes": 250211
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_68339_horizon_1000.csv": {
+      "sha256": "f1058e532ed1914109be0088ba3bf0bffdaa8f73ac430afa01490aa97df7f789",
+      "bytes": 250431
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_68339_horizon_1000.csv": {
+      "sha256": "6636df14cf90bcab1876ccf7833857e737b8dc77efe645f4b482b91c551ba664",
+      "bytes": 250497
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_15360_horizon_10000.csv": {
+      "sha256": "3433c4f771a5eab7401caeaa107f350672a0e20105f10db43b838695c92ddd44",
+      "bytes": 2505589
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_15360_horizon_10000.csv": {
+      "sha256": "eadfd24f45acf3a6e74ad854afccbbc935c4a7434163582025750f42293c1b7a",
+      "bytes": 2506743
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_15360_horizon_10000.csv": {
+      "sha256": "652a2fee6d924f152ff5167a660f6de2d223a0809551551d31ed2a65475f369b",
+      "bytes": 2507132
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_38250_horizon_10000.csv": {
+      "sha256": "ca70db780fd2505ce84f31a9f41e46fe84b85ec57b7a3b76a3062fd28d6a38f1",
+      "bytes": 2501890
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_38250_horizon_10000.csv": {
+      "sha256": "395acb5842e046091307a1cd10ab9eb3598e9bad5ae7a6219b176d89bffa709b",
+      "bytes": 2502218
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_38250_horizon_10000.csv": {
+      "sha256": "5230b7492f1685e35292e99ebc214d62c2299ddc45fe72f8ef4eb3ced10dff84",
+      "bytes": 2503642
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_61139_horizon_10000.csv": {
+      "sha256": "3af8de98ee003aad82f5fda2f1303294dbd264394f86dda293bf1e51bd9fe158",
+      "bytes": 2498500
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_61139_horizon_10000.csv": {
+      "sha256": "ea8fefda903406df01dedb21bad6cfb5e10707c5875b4c6695a9d74ff0eaeae0",
+      "bytes": 2501591
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_61139_horizon_10000.csv": {
+      "sha256": "3571700525ada9ac75b6f60ec92c217e4388d91054f524a077e7493825806e2a",
+      "bytes": 2501005
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_7360_horizon_50000.csv": {
+      "sha256": "c65ae3b79e014ca5875f82b3941205f57c0c94140a294b327a63ba5c4b911d48",
+      "bytes": 12516691
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_7360_horizon_50000.csv": {
+      "sha256": "250f3f236397dc3db646c4b5c93a4cf84a4d7b7355c31e38078dffa1782e8a14",
+      "bytes": 12525141
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_7360_horizon_50000.csv": {
+      "sha256": "a8e3b5ffabea33f7d04c12c1fa571fbd7f15d9d9d867e9e1c8d10ace6824f495",
+      "bytes": 12527700
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_18250_horizon_50000.csv": {
+      "sha256": "76441a6ca33745465f8351740be5584462074c55b90cca035c073dde99d8da4c",
+      "bytes": 12507837
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_18250_horizon_50000.csv": {
+      "sha256": "450aed664b25635547dc98cf3c67a1ea18e0be3567e6104c47d0bbe6312fa956",
+      "bytes": 12516364
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_18250_horizon_50000.csv": {
+      "sha256": "b87e3371d1f743aff1427843a2d33252ff5e739da1d085538b4f875d9d002a50",
+      "bytes": 12520150
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_29139_horizon_50000.csv": {
+      "sha256": "0e26486cfa90bfc598428d1770cd891e68a3775522a3074ab537c72b574487c2",
+      "bytes": 12498276
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_29139_horizon_50000.csv": {
+      "sha256": "c38b1ca6b0bc8a8f89b2d83ce89bc74bea78fcd05123c7fc3d0837be66aeb89b",
+      "bytes": 12511029
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_29139_horizon_50000.csv": {
+      "sha256": "667d35648202c37438b01cf2ee8723497a9cc2ee9745eb1c341d8168b41117c3",
+      "bytes": 12511555
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\metrics\\generalization_metrics_summary.csv": {
+      "sha256": "1999e73157b15d691721176cc68fb90f0540c2d5562d7e5d8f0c43fd164c1f6d",
+      "bytes": 5735
+    }
+  },
+  "csv_sources": {
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\datasets\\train.csv": {
+      "sha256": "d771318cf5f986ec7ddf0815b22deefd05124bf8eea6730015576ecef971a905",
+      "bytes": 9557362
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\datasets\\processed_0104.csv": {
+      "sha256": "5bc0f6776b845289cf242bf5a39c16157ebfb792e38c628d45ba73e8004b2ffe",
+      "bytes": 13339222
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_17340_horizon_100.csv": {
+      "sha256": "b4cba31c558ab4bb05ff96367c50a374db1a46753e376a0a15d0540750cf6dc0",
+      "bytes": 25424
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_17340_horizon_100.csv": {
+      "sha256": "7a7abc815cd971066f251e0cea58d619d973d7053ab08c9eca60f5364c0e7d8f",
+      "bytes": 25448
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_17340_horizon_100.csv": {
+      "sha256": "b007c458e733a4c805259360cfa8b91a9a36575bbb1c4abb145d270b3f2c59b5",
+      "bytes": 25420
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_43200_horizon_100.csv": {
+      "sha256": "b8678fa2cf282d05d9143ae3e83047c96b0d1cecffec79466b4fe5ffed93aa65",
+      "bytes": 25257
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_43200_horizon_100.csv": {
+      "sha256": "3e4a20eb593bf2fe66d2ba45fff97a708ae3b252f1e92bec63eab010b783698e",
+      "bytes": 25278
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_43200_horizon_100.csv": {
+      "sha256": "ff5f18892d187b1cbee63a9f37f90b615be40768b15df03034e82a54b9893795",
+      "bytes": 25292
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_69059_horizon_100.csv": {
+      "sha256": "626a11b3e7442cf3213553328550b0b33a7cb502326723e7477e6902ac5f3535",
+      "bytes": 25240
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_69059_horizon_100.csv": {
+      "sha256": "d63138b0cc231e968c1249b61ac471d3ea033c888d3455d15b86792437b693f2",
+      "bytes": 25274
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_69059_horizon_100.csv": {
+      "sha256": "a6a7f7f76125b0ef5ac44b1b04e99578454d7a947759632491c6d3133caf66c3",
+      "bytes": 25270
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_17260_horizon_500.csv": {
+      "sha256": "407a79c20e84bd6f8acbf7573fe8d63f5cf1c40e1dd094cc78bd68bc5d320aa1",
+      "bytes": 125774
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_17260_horizon_500.csv": {
+      "sha256": "e53c09a93207802b72dc7a36f691a2c73d7aadb78be8c36e1b594994ac496e4b",
+      "bytes": 125871
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_17260_horizon_500.csv": {
+      "sha256": "86a9e0097dbe8970c0b44000e2aac68011ca546bd008c6b532f5414fc1e41fee",
+      "bytes": 125931
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_43000_horizon_500.csv": {
+      "sha256": "254a25f71153c02723c26a5e78d00ee3a1dbd36cd03725ab5412b2a8b514a80f",
+      "bytes": 125610
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_43000_horizon_500.csv": {
+      "sha256": "f4706e6d7a2a21525e0aad2d32f7ed37cbb06fe1d6e17f762108f77b7a5da64c",
+      "bytes": 125683
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_43000_horizon_500.csv": {
+      "sha256": "a456fd167eafc49541b5a8525f76feba1d743104dc36d7b9be1dd4e71a36b036",
+      "bytes": 125757
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_68739_horizon_500.csv": {
+      "sha256": "98c9ef112005340a17b075c463253b52e2cda6f3c186cdd90380657572b8de7e",
+      "bytes": 125319
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_68739_horizon_500.csv": {
+      "sha256": "090b289d48d852a928d76d380f34269dd1909c8ecbd0ad5421c85e1509ab3412",
+      "bytes": 125354
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_68739_horizon_500.csv": {
+      "sha256": "66ed5ae287db51a9f34989775bf68941a626edf91fc3e736ad42538c4ff07f4b",
+      "bytes": 125413
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_17160_horizon_1000.csv": {
+      "sha256": "1546451deebe6fffdf0083a52ea7666d6ad2be622a6008d196b6752b88731a28",
+      "bytes": 250098
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_17160_horizon_1000.csv": {
+      "sha256": "d12409f9e561f22988213c9646c115f42edc9c1e9ddc1442c696f1ac69b17777",
+      "bytes": 250158
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_17160_horizon_1000.csv": {
+      "sha256": "99e6f14dad2b4f989453ff2aca631c97cc2a396e3ded27db6f69f36a2815193b",
+      "bytes": 250311
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_42750_horizon_1000.csv": {
+      "sha256": "fcce0a93bc727eb847a5b8175eba6492d9f57237f50104d65c15e30f1c47bef3",
+      "bytes": 250468
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_42750_horizon_1000.csv": {
+      "sha256": "4690703f8c476a7477f62a2cbdb8eb085a677d236e85d69c91831b20f8230283",
+      "bytes": 250636
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_42750_horizon_1000.csv": {
+      "sha256": "3b1729d48e93b81cae680c3c3eb26bdc693b746a6565172ccf6c88d473258243",
+      "bytes": 250754
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_68339_horizon_1000.csv": {
+      "sha256": "e021556f0369789d480b9cdda075a533667d3eb969a5daf38ec4a1f139c88f32",
+      "bytes": 250211
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_68339_horizon_1000.csv": {
+      "sha256": "f1058e532ed1914109be0088ba3bf0bffdaa8f73ac430afa01490aa97df7f789",
+      "bytes": 250431
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_68339_horizon_1000.csv": {
+      "sha256": "6636df14cf90bcab1876ccf7833857e737b8dc77efe645f4b482b91c551ba664",
+      "bytes": 250497
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_15360_horizon_10000.csv": {
+      "sha256": "3433c4f771a5eab7401caeaa107f350672a0e20105f10db43b838695c92ddd44",
+      "bytes": 2505589
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_15360_horizon_10000.csv": {
+      "sha256": "eadfd24f45acf3a6e74ad854afccbbc935c4a7434163582025750f42293c1b7a",
+      "bytes": 2506743
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_15360_horizon_10000.csv": {
+      "sha256": "652a2fee6d924f152ff5167a660f6de2d223a0809551551d31ed2a65475f369b",
+      "bytes": 2507132
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_38250_horizon_10000.csv": {
+      "sha256": "ca70db780fd2505ce84f31a9f41e46fe84b85ec57b7a3b76a3062fd28d6a38f1",
+      "bytes": 2501890
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_38250_horizon_10000.csv": {
+      "sha256": "395acb5842e046091307a1cd10ab9eb3598e9bad5ae7a6219b176d89bffa709b",
+      "bytes": 2502218
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_38250_horizon_10000.csv": {
+      "sha256": "5230b7492f1685e35292e99ebc214d62c2299ddc45fe72f8ef4eb3ced10dff84",
+      "bytes": 2503642
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_61139_horizon_10000.csv": {
+      "sha256": "3af8de98ee003aad82f5fda2f1303294dbd264394f86dda293bf1e51bd9fe158",
+      "bytes": 2498500
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_61139_horizon_10000.csv": {
+      "sha256": "ea8fefda903406df01dedb21bad6cfb5e10707c5875b4c6695a9d74ff0eaeae0",
+      "bytes": 2501591
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_61139_horizon_10000.csv": {
+      "sha256": "3571700525ada9ac75b6f60ec92c217e4388d91054f524a077e7493825806e2a",
+      "bytes": 2501005
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_7360_horizon_50000.csv": {
+      "sha256": "c65ae3b79e014ca5875f82b3941205f57c0c94140a294b327a63ba5c4b911d48",
+      "bytes": 12516691
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_7360_horizon_50000.csv": {
+      "sha256": "250f3f236397dc3db646c4b5c93a4cf84a4d7b7355c31e38078dffa1782e8a14",
+      "bytes": 12525141
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_7360_horizon_50000.csv": {
+      "sha256": "a8e3b5ffabea33f7d04c12c1fa571fbd7f15d9d9d867e9e1c8d10ace6824f495",
+      "bytes": 12527700
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_18250_horizon_50000.csv": {
+      "sha256": "76441a6ca33745465f8351740be5584462074c55b90cca035c073dde99d8da4c",
+      "bytes": 12507837
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_18250_horizon_50000.csv": {
+      "sha256": "450aed664b25635547dc98cf3c67a1ea18e0be3567e6104c47d0bbe6312fa956",
+      "bytes": 12516364
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_18250_horizon_50000.csv": {
+      "sha256": "b87e3371d1f743aff1427843a2d33252ff5e739da1d085538b4f875d9d002a50",
+      "bytes": 12520150
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_29139_horizon_50000.csv": {
+      "sha256": "0e26486cfa90bfc598428d1770cd891e68a3775522a3074ab537c72b574487c2",
+      "bytes": 12498276
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_29139_horizon_50000.csv": {
+      "sha256": "c38b1ca6b0bc8a8f89b2d83ce89bc74bea78fcd05123c7fc3d0837be66aeb89b",
+      "bytes": 12511029
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_29139_horizon_50000.csv": {
+      "sha256": "667d35648202c37438b01cf2ee8723497a9cc2ee9745eb1c341d8168b41117c3",
+      "bytes": 12511555
+    },
+    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\metrics\\generalization_metrics_summary.csv": {
+      "sha256": "1999e73157b15d691721176cc68fb90f0540c2d5562d7e5d8f0c43fd164c1f6d",
+      "bytes": 5735
+    }
+  },
+  "trajectory_sources": {
+    "H=100,start=17340": [
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_17340_horizon_100.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_17340_horizon_100.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_17340_horizon_100.csv"
+    ],
+    "H=100,start=43200": [
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_43200_horizon_100.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_43200_horizon_100.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_43200_horizon_100.csv"
+    ],
+    "H=100,start=69059": [
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_69059_horizon_100.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_69059_horizon_100.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_69059_horizon_100.csv"
+    ],
+    "H=500,start=17260": [
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_17260_horizon_500.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_17260_horizon_500.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_17260_horizon_500.csv"
+    ],
+    "H=500,start=43000": [
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_43000_horizon_500.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_43000_horizon_500.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_43000_horizon_500.csv"
+    ],
+    "H=500,start=68739": [
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_68739_horizon_500.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_68739_horizon_500.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_68739_horizon_500.csv"
+    ],
+    "H=1000,start=17160": [
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_17160_horizon_1000.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_17160_horizon_1000.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_17160_horizon_1000.csv"
+    ],
+    "H=1000,start=42750": [
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_42750_horizon_1000.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_42750_horizon_1000.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_42750_horizon_1000.csv"
+    ],
+    "H=1000,start=68339": [
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_68339_horizon_1000.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_68339_horizon_1000.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_68339_horizon_1000.csv"
+    ],
+    "H=10000,start=15360": [
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_15360_horizon_10000.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_15360_horizon_10000.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_15360_horizon_10000.csv"
+    ],
+    "H=10000,start=38250": [
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_38250_horizon_10000.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_38250_horizon_10000.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_38250_horizon_10000.csv"
+    ],
+    "H=10000,start=61139": [
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_61139_horizon_10000.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_61139_horizon_10000.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_61139_horizon_10000.csv"
+    ],
+    "H=50000,start=7360": [
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_7360_horizon_50000.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_7360_horizon_50000.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_7360_horizon_50000.csv"
+    ],
+    "H=50000,start=18250": [
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_18250_horizon_50000.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_18250_horizon_50000.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_18250_horizon_50000.csv"
+    ],
+    "H=50000,start=29139": [
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_29139_horizon_50000.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_67\\trajectories\\rolling_hankel_seed_67_start_29139_horizon_50000.csv",
+      "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\result\\Generalization_Test\\seed_68\\trajectories\\rolling_hankel_seed_68_start_29139_horizon_50000.csv"
+    ]
+  },
+  "trajectory_csv_count": 45,
+  "seeds": [
+    66,
+    67,
+    68
+  ],
+  "horizons": [
+    100,
+    500,
+    1000,
+    10000,
+    50000
+  ],
+  "starts_by_horizon": {
+    "100": [
+      17340,
+      43200,
+      69059
+    ],
+    "500": [
+      17260,
+      43000,
+      68739
+    ],
+    "1000": [
+      17160,
+      42750,
+      68339
+    ],
+    "10000": [
+      15360,
+      38250,
+      61139
+    ],
+    "50000": [
+      7360,
+      18250,
+      29139
+    ]
+  },
+  "unit_status": "Recorded engineering scales; absolute units not independently verified.",
+  "full_range_y_axes": true,
+  "data_reduction": {
+    "short_H": "H <= 2000: all points, no reduction",
+    "long_H": "H > 2000: <=2000 contiguous bins; all samples included; mean lines and complete extrema",
+    "bin_counts": {
+      "100": 100,
+      "500": 500,
+      "1000": 1000,
+      "10000": 2000,
+      "50000": 2000
+    },
+    "short_error": "mean(abs(error)) across seeds, not abs(mean(error)); full seed min-max",
+    "long_error": "Fixed trailing 100-point mean of seed mean abs(error), min_periods=1, then bin mean (display only); raw absolute-error maximum across time/seeds per bin",
+    "summary": "Stored mean +/- seed sample SD: average starts within seed, then summarize seeds; no trajectory/display reduction used for metrics",
+    "distribution": "Seven frozen 0101 standardized coordinates; 60 shared full-union-range bins per variable, separate densities; no scaler refit"
+  },
+  "bands": {
+    "short_prediction": "complete pointwise min-max of all three seeds",
+    "long_truth": "complete within-bin time min-max",
+    "long_prediction": "complete within-bin min-max across time AND all three seeds",
+    "non_CI": true,
+    "interpretation": "Extrema bands and seed SD are not confidence intervals"
+  },
+  "validation": "All 45 CSVs checked: finite values, H rows, 13 columns, error identity, seed Time/truth alignment, frozen-scaler dataset slice, protocol starts/times and dataset/scaler SHA256",
+  "distribution_is_not_performance": true,
+  "skill_limitation": "nature-figure resources unavailable; not a complete skill acceptance."
+}

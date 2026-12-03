@@ -1,0 +1,31 @@
+{
+  "states": [
+    "RotorSpeed",
+    "GeneratorSpeed",
+    "GeneratorTorque",
+    "PitchAngle"
+  ],
+  "controls": [
+    "WindSpeed",
+    "PitchAngleSetpoint",
+    "TorqueSetpoint"
+  ],
+  "raw_state_fields": {
+    "RotorSpeed": "grRotorSpeed1",
+    "GeneratorSpeed": "grGeneratorSpeed",
+    "PitchAngle": "grPitchAngle1A",
+    "GeneratorTorque": "grConverterTorque"
+  },
+  "raw_control_fields": {
+    "WindSpeed": "grWindSpeed10s",
+    "PitchAngleSetpoint": "grPitchAngleSetPoint1",
+    "TorqueSetpoint": "grTorqueSetpoint"
+  },
+  "torque_mapping": "GeneratorTorque = 2 * grConverterTorque + 0",
+  "torque_scale": 2.0,
+  "torque_mapping_verified": true,
+  "torque_mapping_verification_scope": "Approved recorded-channel mapping inherited from the frozen baseline. Scale 2.0 is retained; current channel agreement is diagnostic, not independent physical-unit calibration.",
+  "unit_status": "Recorded engineering scales retained; absolute units not independently verified.",
+  "time_alignment": "State history ends at x[k]; control u[k] predicts target x[k+1].",
+  "wind_input": "grWindSpeed10s as recorded; no future wind or reinterpretation as instantaneous wind."
+}

@@ -1,0 +1,140 @@
+{
+  "seed": 66,
+  "start": 18250,
+  "horizon": 50000,
+  "dataset": "processed_0104.csv",
+  "forecast_timestamps": [
+    "2023-01-04 05:04:10",
+    "2023-01-04 18:57:29"
+  ],
+  "nominal_duration_hours": 13.88888888888889,
+  "timestamp_span_hours": 13.88861111111111,
+  "windows": [
+    {
+      "tag": "A",
+      "first": 24406,
+      "stop": 24456,
+      "samples": 50,
+      "elapsed_seconds": [
+        24406,
+        24455
+      ],
+      "timestamps": [
+        "2023-01-04 11:50:56",
+        "2023-01-04 11:51:45"
+      ]
+    },
+    {
+      "tag": "B",
+      "first": 39080,
+      "stop": 39130,
+      "samples": 50,
+      "elapsed_seconds": [
+        39080,
+        39129
+      ],
+      "timestamps": [
+        "2023-01-04 15:55:30",
+        "2023-01-04 15:56:19"
+      ]
+    }
+  ],
+  "window_rule": "50 observed samples; maximum sum of squared state ranges / frozen training SD squared, in first half and last quarter separately; no prediction-error selection",
+  "sources": {
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\datasets\\scaler_0101_train.json": "558cfb6a4e7c09d4aec82dd2c5b140df02444a57aca7c14a372c9db08b16a12f",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Generalization_Test\\seed_66\\metrics\\evaluation_protocol.json": "71390c4d4a1137349b2e43e190630639b2de11b58142b924b9b19dfdd48acb7e",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Generalization_Test\\seed_66\\trajectories\\rolling_hankel_seed_66_start_18250_horizon_50000.csv": "76441a6ca33745465f8351740be5584462074c55b90cca035c073dde99d8da4c",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\datasets\\processed_0104.csv": "5bc0f6776b845289cf242bf5a39c16157ebfb792e38c628d45ba73e8004b2ffe",
+    "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Generalization_Test\\seed_66\\metrics\\metrics_by_start.csv": "ae07ba030c51ef8cf4fc257f26bec7845ec4ad30205ef7a6bd8213133afb23f1"
+  },
+  "source_code": "8cb6ad1adca9d59cc4a9a8afc6f8978d08fc91a073f3e25a2fc760597151835e",
+  "rmse": {
+    "RotorSpeed": 0.07716581142144062,
+    "GeneratorSpeed": 0.6302843971853044,
+    "GeneratorTorque": 0.5932175484041602,
+    "PitchAngle": 0.06488178804863429
+  },
+  "dpi": 600,
+  "figures": [
+    {
+      "file": "long_horizon_seed66_overview_insets.png",
+      "sha256": "ceca8bc4f8dda1218b9faf9d1a6cf6c6d03b75ad3ff35a51732e7ffec0b452c1"
+    },
+    {
+      "file": "RotorSpeed_overview_insets.png",
+      "sha256": "4865e3d6ffa468284bc738936bf457ef18bebf848e96a896bdbb4c7e3c93edd6"
+    },
+    {
+      "file": "RotorSpeed_overview.png",
+      "sha256": "9007c5c03717671973242129a9eea69ba388c37cdead7ddcc0cc674476e064ab"
+    },
+    {
+      "file": "RotorSpeed_detail_A_50steps.png",
+      "sha256": "c997a0c367ad26b0edd842bbe00295662d96e7aa8180626f90309bcf402b5082"
+    },
+    {
+      "file": "RotorSpeed_detail_B_50steps.png",
+      "sha256": "09bb2359696767d59b96ea13103e1f7b85d19254601d9e351c9d2a7233f0d307"
+    },
+    {
+      "file": "GeneratorSpeed_overview_insets.png",
+      "sha256": "beff40cf14d5d34b7bc0cdcde29acc009b016c35e6a43957a692492e50953b59"
+    },
+    {
+      "file": "GeneratorSpeed_overview.png",
+      "sha256": "fce5276fddf76703d2d76eec0d538d2e6ec41cff49fc7edff10e9ca483056aa3"
+    },
+    {
+      "file": "GeneratorSpeed_detail_A_50steps.png",
+      "sha256": "2c9f955b3975a6daa02d5d6813abfe6b804ed0fafd376d4212530fcc0fb045e6"
+    },
+    {
+      "file": "GeneratorSpeed_detail_B_50steps.png",
+      "sha256": "be7777a03af3df731fd96c818e9656852a32f45baef56ee90bd8145064bd28fd"
+    },
+    {
+      "file": "GeneratorTorque_overview_insets.png",
+      "sha256": "e041f0da99592ff6190e36f526f16963d2fa9485dffd46da74f24881776d89b6"
+    },
+    {
+      "file": "GeneratorTorque_overview.png",
+      "sha256": "d4b39dac9e6b9827ade09a353fa16f5b08ade62e0cb35428734ff2920e00ffbd"
+    },
+    {
+      "file": "GeneratorTorque_detail_A_50steps.png",
+      "sha256": "98e9608cd1d14798e76b841fa27d80101df546504dafb3a3fe20ff57dc9e6168"
+    },
+    {
+      "file": "GeneratorTorque_detail_B_50steps.png",
+      "sha256": "a1d128440fa3a955a3f1a279c83ffd7f6aed69c17d6366c488e586d2e57c281d"
+    },
+    {
+      "file": "PitchAngle_overview_insets.png",
+      "sha256": "d31d4ee8a5924d8b4a57fb6bc6b36286962cc1ae61dc2e8873c2053f1450828d"
+    },
+    {
+      "file": "PitchAngle_overview.png",
+      "sha256": "244c4f6defb5f9e8231765bbf252a20cc3e69a658179965f3dd1ec4dacfc1a62"
+    },
+    {
+      "file": "PitchAngle_detail_A_50steps.png",
+      "sha256": "4938bad4c40b1813ea2aa2b02068d2f6000efba5b2a197b544dbc5cee9df33d9"
+    },
+    {
+      "file": "PitchAngle_detail_B_50steps.png",
+      "sha256": "17ac32bd38fafef0ddda75b4564f276c6f3e2b91e9cbb48f5380d86d71a2b248"
+    }
+  ],
+  "no_reinitialization": true,
+  "seed_averaging": false,
+  "smoothing": false,
+  "units": {
+    "RotorSpeed": "rpm",
+    "GeneratorSpeed": "rpm",
+    "GeneratorTorque": "kN·m",
+    "PitchAngle": "°"
+  },
+  "unit_basis": "User-approved inferred engineering units; no additional rescaling",
+  "protected_png_count": 85,
+  "protected_pngs_unchanged": true
+}

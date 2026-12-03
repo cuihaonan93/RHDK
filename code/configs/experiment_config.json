@@ -1,0 +1,16 @@
+{
+  "data": {
+    "sources": {
+      "0101": {"path": "../../RHDK/data/original_0101.csv", "encoding": "gbk", "time_column_index": 1, "time_candidates": ["时间", "Time"], "expected_rows": 86399, "expected_sha256": "ab1c7149a31d8609b55a58b7ccb46229e7fa14f3aa2e907e6f50750197b810ad"},
+      "0104": {"path": "../../RHDK/data/original_0104.csv", "encoding": "utf-8-sig", "time_column": "Time", "time_candidates": ["Time", "timestamp"], "expected_rows": 86400, "expected_sha256": "06fc03b84801c6f0332ac7cdd993c97506add3c4b442f620709568ce5239f558"}
+    },
+    "torque_mapping": {"source": "grConverterTorque", "scale": 2.0, "offset": 0.0, "verified": true, "verification_note": "Approved recorded-channel mapping inherited from the frozen baseline. Scale 2.0 is retained; current channel agreement is diagnostic, not independent physical-unit calibration."}
+  },
+  "split": {"train": 0.70, "validation": 0.15, "test": 0.15},
+  "model": {"state_dim": 4, "control_dim": 3, "history": 100, "latent_dim": 64, "hidden_dim": 128},
+  "training": {"seeds": [66, 67, 68], "horizon": 20, "batch_size": 256, "learning_rate": 0.0005, "weight_decay": 0.0001, "max_epochs": 50, "patience": 12, "reconstruction_weight": 0.3, "stability_weight": 0.1, "optimizer": "Adam", "loss": "MSE", "gradient_clipping": false, "pitch_prior": false, "shuffle": true},
+  "evaluation": {"main_horizons": [100, 500, 1000], "generalization_horizons": [100, 500, 1000, 10000, 50000], "starts": [0.2, 0.5, 0.8], "protocol": "recorded-control free rollout; no future state feedback"},
+  "comparison": {"methods": ["linear_dmdc", "edmdc", "deep_koopman", "neural_narx"], "excluded_methods": ["persistence", "no_control", "autonomous_dlkoopman"]},
+  "ablations": ["no_hankel", "no_rolling"],
+  "paths": {"prepared_data": "../result/datasets", "main": "../result/Main_Experiment", "comparison": "../result/Comparison_Experiment", "ablation": "../result/Ablation_Experiment", "generalization": "../result/Generalization_Test", "figures": "../result"}
+}

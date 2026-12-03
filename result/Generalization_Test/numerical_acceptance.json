@@ -1,0 +1,39 @@
+{
+  "status": "numerical_acceptance_passed",
+  "trajectory_count": 45,
+  "metric_rows": 180,
+  "protected_file_count": 493,
+  "png_count": 12,
+  "independent_checks": [
+    "All raw-source, frozen-input and source hashes",
+    "All 45 trajectory truth/time/scaler alignment",
+    "All 180 rows of MAE/RMSE/R2/Pearson/endpoint metrics",
+    "Separate start and seed summary recomputation",
+    "PNG file integrity and 500 DPI; not visual acceptance"
+  ],
+  "visual_acceptance": "Blocked: BROWSER_RUN_CONTEXT_AMBIGUOUS; no visual quality claim",
+  "theory_boundary": "Same-turbine recorded-control cross-date validation only; not a stability proof or closed-loop equivalence",
+  "checkpoint_replay_checks": [
+    {
+      "seed": 66,
+      "horizon": 50000,
+      "start": 7360,
+      "prediction_replay": "matched",
+      "future_truth_invariance": true
+    },
+    {
+      "seed": 67,
+      "horizon": 100,
+      "start": 17340,
+      "prediction_replay": "matched",
+      "future_truth_invariance": true
+    },
+    {
+      "seed": 68,
+      "horizon": 100,
+      "start": 17340,
+      "prediction_replay": "matched",
+      "future_truth_invariance": true
+    }
+  ]
+}

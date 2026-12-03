@@ -1,0 +1,39 @@
+{
+  "scope": "Distribution diagnostics only; these statistics are NOT used to normalize model inputs.",
+  "0104_recorded_mean": {
+    "RotorSpeed": 12.03067525653935,
+    "GeneratorSpeed": 278.0874508101852,
+    "GeneratorTorque": 192.4930851537037,
+    "PitchAngle": 8.616862847222222,
+    "WindSpeed": 13.462062674409724,
+    "PitchAngleSetpoint": 8.616860424859178,
+    "TorqueSetpoint": 192.53815686319444
+  },
+  "0104_recorded_std": {
+    "RotorSpeed": 0.17383268381300504,
+    "GeneratorSpeed": 3.501094498247522,
+    "GeneratorTorque": 4.743702584925429,
+    "PitchAngle": 2.2965843966445774,
+    "WindSpeed": 1.872843579823014,
+    "PitchAngleSetpoint": 2.2966053329576357,
+    "TorqueSetpoint": 4.732123799293921
+  },
+  "0104_mean_in_frozen_train_coordinates": {
+    "RotorSpeed": 0.3736369632435188,
+    "GeneratorSpeed": 0.3821147456938293,
+    "GeneratorTorque": 0.8864541161139914,
+    "PitchAngle": 1.1410115282216284,
+    "WindSpeed": 1.0102437957017973,
+    "PitchAngleSetpoint": 1.1410137323532379,
+    "TorqueSetpoint": 0.8865209825679478
+  },
+  "0104_std_in_frozen_train_coordinates": {
+    "RotorSpeed": 0.4099638255305385,
+    "GeneratorSpeed": 0.3654040422997253,
+    "GeneratorTorque": 0.18421528255695077,
+    "PitchAngle": 0.5207523503056793,
+    "WindSpeed": 0.7335165248682336,
+    "PitchAngleSetpoint": 0.5207579720152381,
+    "TorqueSetpoint": 0.18377671717683944
+  }
+}

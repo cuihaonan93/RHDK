@@ -1,0 +1,9 @@
+{
+  "failure": {
+    "status": "failed",
+    "error_type": "ValueError",
+    "error": "Frozen model/training source changed: models/rolling_hankel_koopman.py"
+  },
+  "resolution": "Use the later frozen ablation core anchor; main weights and inputs unchanged.",
+  "replay": "All 27 Main trajectories replayed: current and original model exactly equal; saved GPU CSV matched within rtol=2e-4/atol=2e-5."
+}

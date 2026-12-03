@@ -1,0 +1,32 @@
+{
+  "fit_partition": "0101 train only",
+  "columns": [
+    "RotorSpeed",
+    "GeneratorSpeed",
+    "GeneratorTorque",
+    "PitchAngle",
+    "WindSpeed",
+    "PitchAngleSetpoint",
+    "TorqueSetpoint"
+  ],
+  "ddof": 0,
+  "constant_columns": [],
+  "mean": {
+    "RotorSpeed": 11.872245873146051,
+    "GeneratorSpeed": 274.426243820169,
+    "GeneratorTorque": 169.6661262626697,
+    "PitchAngle": 3.5848562310884766,
+    "WindSpeed": 10.882668014996941,
+    "PitchAngleSetpoint": 3.5848525372801396,
+    "TorqueSetpoint": 169.71085259621023
+  },
+  "std": {
+    "RotorSpeed": 0.42401956706313376,
+    "GeneratorSpeed": 9.58143340783221,
+    "GeneratorTorque": 25.750863441304862,
+    "PitchAngle": 4.4101277609145555,
+    "WindSpeed": 2.5532397925996904,
+    "PitchAngleSetpoint": 4.410120356046002,
+    "TorqueSetpoint": 25.749310750503987
+  }
+}

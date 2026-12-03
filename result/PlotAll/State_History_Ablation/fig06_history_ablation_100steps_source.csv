@@ -1,0 +1,9 @@
+state,method,label,horizon,NRMSE_mean,NRMSE_seed_SD,seeds,starts_per_seed
+RotorSpeed,rolling_hankel,RHDK,100,11.74851102501749,0.3669081195331686,3,3
+RotorSpeed,no_hankel,Current state only,100,20.170620971847516,0.12005061256062739,3,3
+GeneratorSpeed,rolling_hankel,RHDK,100,5.720790199798968,0.09241333792505531,3,3
+GeneratorSpeed,no_hankel,Current state only,100,6.736645065022865,0.24704597135529666,3,3
+GeneratorTorque,rolling_hankel,RHDK,100,1.9627492279251526,0.17853115172359957,3,3
+GeneratorTorque,no_hankel,Current state only,100,1.8508578232056938,0.0752786150893621,3,3
+PitchAngle,rolling_hankel,RHDK,100,1.34403657200668,0.08641233121560779,3,3
+PitchAngle,no_hankel,Current state only,100,1.5087858967420769,0.21535271725868552,3,3

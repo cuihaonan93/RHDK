@@ -1,0 +1,68 @@
+{
+  "dataset": "0101",
+  "path": "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\RHDK\\data\\original_0101.csv",
+  "sha256": "ab1c7149a31d8609b55a58b7ccb46229e7fa14f3aa2e907e6f50750197b810ad",
+  "rows": 86399,
+  "time_column": "时间",
+  "start": "2023-01-01T00:00:01",
+  "end": "2023-01-01T23:59:59",
+  "sampling_seconds": 1,
+  "required_raw_fields": [
+    "grRotorSpeed1",
+    "grGeneratorSpeed",
+    "grPitchAngle1A",
+    "grConverterTorque",
+    "grWindSpeed10s",
+    "grPitchAngleSetPoint1",
+    "grTorqueSetpoint"
+  ],
+  "duplicate_timestamps": 0,
+  "nonfinite_values": 0,
+  "missing_values": {
+    "grRotorSpeed1": 0,
+    "grGeneratorSpeed": 0,
+    "grPitchAngle1A": 0,
+    "grConverterTorque": 0,
+    "grWindSpeed10s": 0,
+    "grPitchAngleSetPoint1": 0,
+    "grTorqueSetpoint": 0
+  },
+  "encoding": "gbk",
+  "raw_ranges": {
+    "grRotorSpeed1": {
+      "min": 6.499769,
+      "max": 12.62697
+    },
+    "grGeneratorSpeed": {
+      "min": 150.4,
+      "max": 290.0
+    },
+    "grPitchAngle1A": {
+      "min": 0.0,
+      "max": 17.82
+    },
+    "grConverterTorque": {
+      "min": -0.035,
+      "max": 98.515
+    },
+    "grWindSpeed10s": {
+      "min": 6.070854,
+      "max": 19.36994
+    },
+    "grPitchAngleSetPoint1": {
+      "min": 0.0,
+      "max": 17.84
+    },
+    "grTorqueSetpoint": {
+      "min": 0.0,
+      "max": 196.0
+    }
+  },
+  "unit_status": "Raw headers do not supply units; recorded scales are retained, not independently calibrated.",
+  "torque_mapping_diagnostic": {
+    "scale": 2.0,
+    "mapped_state_minus_setpoint_mae": 0.200125206108867,
+    "mapped_state_setpoint_correlation": 0.9999440744251987,
+    "scope": "Recorded-channel agreement only; not a physical-unit or actuator calibration."
+  }
+}

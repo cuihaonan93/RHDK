@@ -1,0 +1,104 @@
+{
+  "dataset": "processed_0104.csv",
+  "row_count": 86400,
+  "history": 100,
+  "horizons": [
+    100,
+    500,
+    1000,
+    10000,
+    50000
+  ],
+  "starts_by_horizon": {
+    "100": [
+      17340,
+      43200,
+      69059
+    ],
+    "500": [
+      17260,
+      43000,
+      68739
+    ],
+    "1000": [
+      17160,
+      42750,
+      68339
+    ],
+    "10000": [
+      15360,
+      38250,
+      61139
+    ],
+    "50000": [
+      7360,
+      18250,
+      29139
+    ]
+  },
+  "start_rule": "20/50/80 percent quantiles of safe forecast-start interval [L, N-H-1]",
+  "controls": [
+    "WindSpeed",
+    "PitchAngleSetpoint",
+    "TorqueSetpoint"
+  ],
+  "future_state_feedback": false,
+  "scaler": "0101 train only",
+  "states": [
+    "RotorSpeed",
+    "GeneratorSpeed",
+    "GeneratorTorque",
+    "PitchAngle"
+  ],
+  "raw_state_fields": {
+    "RotorSpeed": "grRotorSpeed1",
+    "GeneratorSpeed": "grGeneratorSpeed",
+    "PitchAngle": "grPitchAngle1A",
+    "GeneratorTorque": "grConverterTorque"
+  },
+  "raw_control_fields": {
+    "WindSpeed": "grWindSpeed10s",
+    "PitchAngleSetpoint": "grPitchAngleSetPoint1",
+    "TorqueSetpoint": "grTorqueSetpoint"
+  },
+  "torque_mapping": "GeneratorTorque = 2 * grConverterTorque + 0",
+  "torque_scale": 2.0,
+  "torque_mapping_verified": true,
+  "torque_mapping_verification_scope": "Approved recorded-channel mapping inherited from the frozen baseline. Scale 2.0 is retained; current channel agreement is diagnostic, not independent physical-unit calibration.",
+  "unit_status": "Recorded engineering scales retained; absolute units not independently verified.",
+  "time_alignment": "State history ends at x[k]; control u[k] predicts target x[k+1].",
+  "wind_input": "grWindSpeed10s as recorded; no future wind or reinterpretation as instantaneous wind.",
+  "dataset_sha256": "5bc0f6776b845289cf242bf5a39c16157ebfb792e38c628d45ba73e8004b2ffe",
+  "scaler_sha256": "558cfb6a4e7c09d4aec82dd2c5b140df02444a57aca7c14a372c9db08b16a12f",
+  "start_times_by_horizon": {
+    "100": [
+      "2023-01-04 04:49:00",
+      "2023-01-04 12:00:00",
+      "2023-01-04 19:10:59"
+    ],
+    "500": [
+      "2023-01-04 04:47:40",
+      "2023-01-04 11:56:40",
+      "2023-01-04 19:05:39"
+    ],
+    "1000": [
+      "2023-01-04 04:46:00",
+      "2023-01-04 11:52:30",
+      "2023-01-04 18:58:59"
+    ],
+    "10000": [
+      "2023-01-04 04:16:00",
+      "2023-01-04 10:37:30",
+      "2023-01-04 16:58:59"
+    ],
+    "50000": [
+      "2023-01-04 02:02:40",
+      "2023-01-04 05:04:10",
+      "2023-01-04 08:05:39"
+    ]
+  },
+  "index_definition": "Start is the first forecast target; true history is [start-L,start); first control is u[start-1].",
+  "method": "rolling_hankel",
+  "seed": 68,
+  "checkpoint_sha256": "b8cc763102a8083ca5031e5598f00fbe2ea4f123a68ebfb6cae2d5882ff83dcd"
+}

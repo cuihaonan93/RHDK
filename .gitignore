@@ -1,0 +1,21 @@
+# Raw field records are not distributed: each file is ~262 MB, above GitHub's
+# 100 MB per-file limit, and the records are subject to the data provider's terms.
+# Anchored to the repository root so that code/data/ (source module) is kept.
+/data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Figure tool scratch and snapshot cache (large generated SVG/PDF blobs)
+code/visualization/tavottofile/
+
+# OS and editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/

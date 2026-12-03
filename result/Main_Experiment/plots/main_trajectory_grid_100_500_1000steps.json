@@ -1,0 +1,42 @@
+{
+  "horizons": [
+    100,
+    500,
+    1000
+  ],
+  "states": [
+    "RotorSpeed",
+    "GeneratorSpeed",
+    "GeneratorTorque",
+    "PitchAngle"
+  ],
+  "seeds": [
+    66,
+    67,
+    68
+  ],
+  "start_indices": {
+    "100": 6480,
+    "500": 6280,
+    "1000": 6030
+  },
+  "prediction": "arithmetic mean across seeds",
+  "units": {
+    "RotorSpeed": "rpm",
+    "GeneratorSpeed": "rpm",
+    "GeneratorTorque": "kN\u00b7m",
+    "PitchAngle": "\u00b0"
+  },
+  "unit_basis": "User-approved inferred engineering units; not manufacturer-certified. No data rescaling.",
+  "seed_band": "pointwise seed min-max, not a confidence interval",
+  "colors": {
+    "observed": "#44484E",
+    "predicted": "#8C9BB7"
+  },
+  "line_widths_pt": {
+    "observed": 0.55,
+    "predicted": 0.6
+  },
+  "format": "PNG",
+  "dpi": 600
+}

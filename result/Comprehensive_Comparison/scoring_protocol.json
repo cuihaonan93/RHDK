@@ -1,0 +1,41 @@
+{
+  "figure_claim": "Methods trade prediction fit against model size; numerical finiteness alone does not prove stability.",
+  "methods": [
+    "rolling_hankel",
+    "linear_dmdc",
+    "edmdc",
+    "deep_koopman",
+    "neural_narx"
+  ],
+  "states": [
+    "RotorSpeed",
+    "GeneratorSpeed",
+    "GeneratorTorque",
+    "PitchAngle"
+  ],
+  "horizons": [
+    100,
+    500,
+    1000
+  ],
+  "seeds": [
+    66,
+    67,
+    68
+  ],
+  "scaler": "0101 train only; each state RMSE divided by its frozen training standard deviation",
+  "fit_score": "1/(1+mean_NRMSE); average starts, then seeds, states and horizons equally",
+  "parameter_score": "log(1+minimum parameter count among these five methods)/log(1+method parameter count); cohort-relative, no hardware claim",
+  "finite_fraction": "Finite complete trajectory count / 27; all current methods pass. Invalid input causes failure, not exclusion or a score. Numeric validity only, not a theorem or forced-response bound",
+  "positive_R2_fraction": "Fraction of 108 state/windows with R2>0; beats that segment's truth-mean scoring reference, not a stability guarantee",
+  "analysability": "Separate structural CSV/table; no subjective ordinal score",
+  "long_diagnostics": "Each H1000 trajectory: first and final 100 points; errors divided by frozen train std; max error and tail/head ratios retained",
+  "aggregation": "No weighted total, radar area, significance claim or best-seed/start selection",
+  "limitations": [
+    "Main uses 100-state history; baselines use current state",
+    "Deterministic regression replicas are not independent repeats",
+    "No cross-date comparative score: only Main has 0104 evidence",
+    "Latent A spectrum is not the rolling closed-map spectrum"
+  ],
+  "skill_repair": "Local source rejected by installer; full original repository clone timed out after 300s; installed Skill still lacks resources"
+}

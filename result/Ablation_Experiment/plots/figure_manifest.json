@@ -1,0 +1,464 @@
+{
+  "plot_source_sha256": "bdc5eb4f18e7839e745d4363ecfa0637cfc511b6522b1f4cfd08307e8a0a938d",
+  "plot_style_sha256": "8102521d3b6d64c25eca3c4a23a1a3bdc1a314751b79f98d36aa32b11b597672",
+  "protocol": "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\protocol\\evaluation_protocol.json",
+  "main_protocol": "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\protocol\\evaluation_protocol.json",
+  "starts_by_horizon": {
+    "100": [
+      2652,
+      6480,
+      10308
+    ],
+    "500": [
+      2572,
+      6280,
+      9988
+    ],
+    "1000": [
+      2472,
+      6030,
+      9588
+    ]
+  },
+  "seeds": [
+    66,
+    67,
+    68
+  ],
+  "methods": {
+    "rolling_hankel": "Full (frozen Main)",
+    "no_hankel": "No Hankel",
+    "no_rolling": "No rolling"
+  },
+  "states": [
+    "RotorSpeed",
+    "GeneratorSpeed",
+    "GeneratorTorque",
+    "PitchAngle"
+  ],
+  "format": "PNG",
+  "dpi": 500,
+  "trajectory_csv_count": 81,
+  "summary_row_count": 36,
+  "input_csv_count": 82,
+  "validation_rule": "All expected CSVs: H rows, 13 columns, finite states and monotone Time; aligned truth/Time across every method and seed; error=prediction-truth. Summary: exactly 36 unique complete keys, finite means/SDs.",
+  "prediction_rule": "Arithmetic mean over all seeds 66/67/68; no seed/start selection.",
+  "seedband_rule": "Complete seed min-max in independent linear method grids; NOT a confidence interval.",
+  "absolute_error_rule": "Mean(abs(prediction-truth)) across seeds, NOT abs(mean prediction-truth).",
+  "metric_rule": "Existing summary read unchanged: first average starts within seed, then mean and seed SD; no recomputation or rewrite.",
+  "scale_rule": "Overview symlog, threshold=max(1% median abs(truth),1e-8); nine method grids always supplied, independent full linear ranges; no clipping.",
+  "errorbar_rule": "Full +/- seed SD; symlog threshold=max(1% smallest positive panel mean,1e-8), including nonpositive lower endpoints; no truncation.",
+  "ratio_rule": "RMSE_mean / same-state/H Main RMSE_mean; Full=1; SD uses fixed Main mean denominator, not ratio uncertainty.",
+  "radar_rule": "1/(1+ratio), fixed 0..1; Full=0.5, never forced to rank best; all results retained.",
+  "skill_validation": "Not a complete nature-figure Skill acceptance: installed static/resources/scripts are unavailable; parent must perform integrated acceptance.",
+  "figures": [
+    {
+      "file": "ablation_trajectory_100steps.png",
+      "meaning": "4 states x 3 starts; truth + three seed-mean predictions; full-range symlog",
+      "source_csvs": [
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_10308_horizon_100.csv"
+      ],
+      "horizon": 100,
+      "starts": [
+        2652,
+        6480,
+        10308
+      ]
+    },
+    {
+      "file": "ablation_error_100steps.png",
+      "meaning": "4 states x 3 starts; seed mean ABS error; full-range symlog",
+      "source_csvs": [
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_10308_horizon_100.csv"
+      ],
+      "horizon": 100,
+      "starts": [
+        2652,
+        6480,
+        10308
+      ]
+    },
+    {
+      "file": "ablation_method_grid_100steps_start_2652.png",
+      "meaning": "4 states x 3 methods; independent full linear scales, seed mean + min-max (not CI)",
+      "source_csvs": [
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_2652_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_2652_horizon_100.csv"
+      ],
+      "horizon": 100,
+      "start": 2652
+    },
+    {
+      "file": "ablation_method_grid_100steps_start_6480.png",
+      "meaning": "4 states x 3 methods; independent full linear scales, seed mean + min-max (not CI)",
+      "source_csvs": [
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_6480_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_6480_horizon_100.csv"
+      ],
+      "horizon": 100,
+      "start": 6480
+    },
+    {
+      "file": "ablation_method_grid_100steps_start_10308.png",
+      "meaning": "4 states x 3 methods; independent full linear scales, seed mean + min-max (not CI)",
+      "source_csvs": [
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_10308_horizon_100.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_10308_horizon_100.csv"
+      ],
+      "horizon": 100,
+      "start": 10308
+    },
+    {
+      "file": "ablation_trajectory_500steps.png",
+      "meaning": "4 states x 3 starts; truth + three seed-mean predictions; full-range symlog",
+      "source_csvs": [
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_9988_horizon_500.csv"
+      ],
+      "horizon": 500,
+      "starts": [
+        2572,
+        6280,
+        9988
+      ]
+    },
+    {
+      "file": "ablation_error_500steps.png",
+      "meaning": "4 states x 3 starts; seed mean ABS error; full-range symlog",
+      "source_csvs": [
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_9988_horizon_500.csv"
+      ],
+      "horizon": 500,
+      "starts": [
+        2572,
+        6280,
+        9988
+      ]
+    },
+    {
+      "file": "ablation_method_grid_500steps_start_2572.png",
+      "meaning": "4 states x 3 methods; independent full linear scales, seed mean + min-max (not CI)",
+      "source_csvs": [
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_2572_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_2572_horizon_500.csv"
+      ],
+      "horizon": 500,
+      "start": 2572
+    },
+    {
+      "file": "ablation_method_grid_500steps_start_6280.png",
+      "meaning": "4 states x 3 methods; independent full linear scales, seed mean + min-max (not CI)",
+      "source_csvs": [
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_6280_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_6280_horizon_500.csv"
+      ],
+      "horizon": 500,
+      "start": 6280
+    },
+    {
+      "file": "ablation_method_grid_500steps_start_9988.png",
+      "meaning": "4 states x 3 methods; independent full linear scales, seed mean + min-max (not CI)",
+      "source_csvs": [
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_9988_horizon_500.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_9988_horizon_500.csv"
+      ],
+      "horizon": 500,
+      "start": 9988
+    },
+    {
+      "file": "ablation_trajectory_1000steps.png",
+      "meaning": "4 states x 3 starts; truth + three seed-mean predictions; full-range symlog",
+      "source_csvs": [
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_9588_horizon_1000.csv"
+      ],
+      "horizon": 1000,
+      "starts": [
+        2472,
+        6030,
+        9588
+      ]
+    },
+    {
+      "file": "ablation_error_1000steps.png",
+      "meaning": "4 states x 3 starts; seed mean ABS error; full-range symlog",
+      "source_csvs": [
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_9588_horizon_1000.csv"
+      ],
+      "horizon": 1000,
+      "starts": [
+        2472,
+        6030,
+        9588
+      ]
+    },
+    {
+      "file": "ablation_method_grid_1000steps_start_2472.png",
+      "meaning": "4 states x 3 methods; independent full linear scales, seed mean + min-max (not CI)",
+      "source_csvs": [
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_2472_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_2472_horizon_1000.csv"
+      ],
+      "horizon": 1000,
+      "start": 2472
+    },
+    {
+      "file": "ablation_method_grid_1000steps_start_6030.png",
+      "meaning": "4 states x 3 methods; independent full linear scales, seed mean + min-max (not CI)",
+      "source_csvs": [
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_6030_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_6030_horizon_1000.csv"
+      ],
+      "horizon": 1000,
+      "start": 6030
+    },
+    {
+      "file": "ablation_method_grid_1000steps_start_9588.png",
+      "meaning": "4 states x 3 methods; independent full linear scales, seed mean + min-max (not CI)",
+      "source_csvs": [
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_66\\trajectories\\rolling_hankel_seed_66_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_67\\trajectories\\rolling_hankel_seed_67_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Main_Experiment\\seed_68\\trajectories\\rolling_hankel_seed_68_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_66\\trajectories\\no_hankel_seed_66_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_67\\trajectories\\no_hankel_seed_67_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_hankel\\seed_68\\trajectories\\no_hankel_seed_68_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_66\\trajectories\\no_rolling_seed_66_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_67\\trajectories\\no_rolling_seed_67_start_9588_horizon_1000.csv",
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\no_rolling\\seed_68\\trajectories\\no_rolling_seed_68_start_9588_horizon_1000.csv"
+      ],
+      "horizon": 1000,
+      "start": 9588
+    },
+    {
+      "file": "ablation_rmse_bar.png",
+      "meaning": "4 states x 3 H; three RMSE means +/- seed SD",
+      "source_csvs": [
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\metrics\\ablation_metrics_summary.csv"
+      ]
+    },
+    {
+      "file": "ablation_relative_performance.png",
+      "meaning": "RMSE/Main; lower better; Full=1",
+      "source_csvs": [
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\metrics\\ablation_metrics_summary.csv"
+      ]
+    },
+    {
+      "file": "ablation_radar.png",
+      "meaning": "1/(1+RMSE/Main); fixed 0..1; Full=0.5",
+      "source_csvs": [
+        "D:\\wind\\MPC控制\\RHDK\\experiment\\result\\Ablation_Experiment\\metrics\\ablation_metrics_summary.csv"
+      ]
+    }
+  ]
+}

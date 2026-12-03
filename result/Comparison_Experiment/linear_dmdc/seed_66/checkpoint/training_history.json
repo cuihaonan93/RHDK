@@ -1,0 +1,27 @@
+[
+  {
+    "ridge": 0.0,
+    "status": "valid",
+    "validation_rollout_mse": 1261760459707906.8
+  },
+  {
+    "ridge": 1e-06,
+    "status": "valid",
+    "validation_rollout_mse": 16791495202868.316
+  },
+  {
+    "ridge": 0.0001,
+    "status": "valid",
+    "validation_rollout_mse": 0.029783501079149337
+  },
+  {
+    "ridge": 0.01,
+    "status": "valid",
+    "validation_rollout_mse": 0.031635799769579066
+  },
+  {
+    "ridge": 1.0,
+    "status": "valid",
+    "validation_rollout_mse": 0.11429208519859849
+  }
+]
