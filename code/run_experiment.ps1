@@ -1,7 +1,7 @@
 param(
     [ValidateSet("inspect", "prepare", "train-main", "train-comparison", "train-ablation", "evaluate-main", "evaluate-comparison", "evaluate-ablation", "evaluate-generalization", "plot-datasets", "plot-main", "plot-comparison", "plot-ablation", "plot-generalization")]
     [string]$Stage = "inspect",
-    [string]$Python = "C:\Users\15382\anaconda3\envs\StudyPyTorch\python.exe",
+    [string]$Python = "python",
     [string]$Device = "cuda",
     [int]$Seed = 0
 )

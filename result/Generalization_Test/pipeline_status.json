@@ -20,17 +20,17 @@
   ],
   "elapsed_seconds": 287.07120839999993,
   "plots": [
-    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_trajectory_100steps.png",
-    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_error_100steps.png",
-    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_trajectory_500steps.png",
-    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_error_500steps.png",
-    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_trajectory_1000steps.png",
-    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_error_1000steps.png",
-    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_trajectory_10000steps.png",
-    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_error_10000steps.png",
-    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_trajectory_50000steps.png",
-    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_error_50000steps.png",
-    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_horizon_summary.png",
-    "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\experiment\\code\\..\\result\\Generalization_Test\\plots\\distribution_shift_diagnostic.png"
+    "<workspace>\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_trajectory_100steps.png",
+    "<workspace>\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_error_100steps.png",
+    "<workspace>\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_trajectory_500steps.png",
+    "<workspace>\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_error_500steps.png",
+    "<workspace>\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_trajectory_1000steps.png",
+    "<workspace>\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_error_1000steps.png",
+    "<workspace>\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_trajectory_10000steps.png",
+    "<workspace>\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_error_10000steps.png",
+    "<workspace>\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_trajectory_50000steps.png",
+    "<workspace>\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_error_50000steps.png",
+    "<workspace>\\experiment\\code\\..\\result\\Generalization_Test\\plots\\generalization_horizon_summary.png",
+    "<workspace>\\experiment\\code\\..\\result\\Generalization_Test\\plots\\distribution_shift_diagnostic.png"
   ]
 }

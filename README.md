@@ -106,3 +106,11 @@ See `result/*/metrics/` for the per-run values and `result/*/plots/` for the fig
 
 Anonymized data and the implementation are intended for release alongside the associated
 manuscript. Raw field records are available only subject to the data provider's terms.
+
+## License
+
+The source code and the result files in this repository are released under the MIT
+License; see [LICENSE](LICENSE).
+
+The MIT License does **not** cover the raw field records described above. Those records
+are not included in this repository and remain subject to the data provider's terms.

@@ -1,6 +1,6 @@
 {
   "dataset": "0101",
-  "path": "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\RHDK\\data\\original_0101.csv",
+  "path": "<workspace>\\RHDK\\data\\original_0101.csv",
   "sha256": "ab1c7149a31d8609b55a58b7ccb46229e7fa14f3aa2e907e6f50750197b810ad",
   "rows": 86399,
   "time_column": "时间",

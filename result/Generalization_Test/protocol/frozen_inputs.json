@@ -509,7 +509,7 @@
   },
   "raw_0104": {
     "dataset": "0104",
-    "path": "C:\\Users\\15382\\Desktop\\Wind\\MPC控制\\RHDK\\data\\original_0104.csv",
+    "path": "<workspace>\\RHDK\\data\\original_0104.csv",
     "sha256": "06fc03b84801c6f0332ac7cdd993c97506add3c4b442f620709568ce5239f558",
     "rows": 86400,
     "time_column": "Time",
